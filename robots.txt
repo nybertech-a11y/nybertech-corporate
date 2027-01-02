@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nybertech.com.tr/sitemap.xml
